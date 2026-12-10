@@ -1,0 +1,25 @@
+Domain,Form_Name,Field_Order,CDASH_Variable,Field_Label,Data_Type,Length_Format,Required,Codelist_Allowed_Values,Skip_Logic_Condition,SDTM_Annotation
+DM,Demographics,1,BRTHYY, Birth Year,Date,4 (YYYY),Y,1920-2008,None,DM.BRTHDTC
+DM,Demographics,2,SEX,Sex,Codelist,1,Y,M=Male | F=Female | O=Other,None, DM,SEX
+DM,Demographics,3,RFICDAT, Infromed Consent Date,Date,YYYY-MM-DD,Y,<=Baseline Visit Date, None, DM.RFICDTC
+VS,Vital Signs,1,VSPERF, Vital Signs Performed,Codelist,1,Y,Y=Yes | N=No,If N disable fields 2-5,VS.VSSTAT
+VS,Vital Signs,2,VSDAT, Vital Signs Date,Date,(YYYY-MM-DD),Conditional,Valid Study Date,Enable if VSPERF = Y,VS.VSDTC
+VS,Vital Signs,3,SYSBP,Systolic Blood Pressure (mmHg),Int,3,Conditional,60-250,Enable if VSPERF = Y,VS.VSORRES (VSTESTCD=SYSBP)
+VS,Vital Signs,4.DIABP, Diastolic Blood Pressure (mmHg),Int,3,Conditional,30-150,Enable if VSPERF = Y,VS.VSORRES (VSTESTCD=DIABP)
+VS,Vital Signs,5,PULSE,Pules Rate (beats/min),Int,3,Conditional,30-220,Enable if VSPERF = Y,VS.VSORRES (VSTESTCD=PULSE)
+AE,Adverse Events,1,AEOCCUR,Adverse Event Occurance,Codelist,1,Y,Y=Yes | N=No,If Y trigger/unlock AE Log form; if N disable AE log
+AE,Adverse Events,2,AETERM,Reported Term for the Adverse Event,Char,200,Conditional,Free text (MedDRA coded downstream),Enable if AEOCCUR = Y, AE.AETERM
+AE,Adverse Events,3,AESTDAT,Adverse Event Start Date,Date,YYYY-MM-DD,Conditional,>= RFICDAT,Enable if AEOCCUR = Y,AE.AESTDTC
+AE,Adverse Events,4,AEONGO,Ongoing Adverse Event,Codelist,1,Conditional,Y=Yes | N=No,Enable if AEOCCUR = Y | if Y disable AEENDAT,AE.AEENRF
+AE,Adverse Events,4,AEENDAT,Adverse Event End Date,Date,YYYY-MM-DD,Conditional,>= AESTDAT,Enable if AEOCCUR = Y | Enable if AEONGO = N,AE.AEENDTC
+AE,Adverse Events,5,AESEV,Severity / Intensity,Codelist,10,Conditional,MILD | MODERATE | SEVERE,Enable if AEOCCUR = Y,AE.AESEV
+AE,Adverse Events,6,AESER,AE Serious Event,Codelist,1,Conditional,Y=Yes | N=No,Enable if AEOCCUR = Y | If Y trigger SAE Alert,AE.AESER
+CM,Concomitant Medications,1,CMTRT,Reported Name of Drug Med or Therapy,Text,200,N,Free text (WHODrug coded downstream),None,CM.CMTRT
+CM,Concomitant Medications,2,CMINDC,CM Indication,Text,200,N,Free text or AE Link,None,CM.CMINDC
+CM,Concomitant Medications,3,CMSTDAT,Medication Start Date,Date,YYYY-MM-DD,Y,Valid Date (Partial allowed),None,CM.CMSTDTC
+CM,Concomitant Medications,4,CMONGO,Ongoing at End of Study?,Codelist,1,Y,Y=Yes | N=No,If Y disable CMENDAT,CM.CMENRF
+CM,Concomitant Medications,5,CMENDAT, Concomitant Meds End Date,Date,YYYY-MM-DD,Valid Date (Partial allowed),None,CM.CMENDAT
+QS_MIDAS,Migraine Disability Test,1,QSPERM, Was the MIDAS Questionnaire Completed?,Codelist,1,Y=Yes | N=NO,QS.QSSTAT
+QS_HIT6,Headache Impact Test,2,QSPERM,Was the HIT-6 Questionnaire Completed?,Codelist,1,Y=Yes | N=NO,QS.QSSTAT
+QS_mTOC,Migraine Treatment Optimization Questionnaire,3,QSPERM,Was the mTOC-4 Questionnaire Completed?,Codelist,1,Y=Yes | N=NO,QS.QSSTAT
+QS_MFIQ,Migraine Functional Impact Questionnaire,4,QSPERM,Was the MFIQ Questionnaire Completed?,Codelist,1,Y=Yes | N=NO,QS.QSSTAT
