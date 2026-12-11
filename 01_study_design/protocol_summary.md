@@ -18,7 +18,7 @@
 | Visit Code | Visit Name | Target Study Day | Allowed Window | Key Assessments |
 | :--- | :--- | :--- | :--- | :--- |
 | **V1** | Screening | Day -14 | Day -28 to Day -1 | Informed Consent, Demographics, Medical History, Prior Medications |
-| **V2** | Baseline / Randomization | Day 1 | Day 1 | First Dose, Eligibility Criteria Confirmation, Randomization, Vital Signs, Adverse Events, ConMeds, MIDAS, HIT-6, mTOC-4, MFIQ |
+| **V2** | Baseline / Randomization | Day 1 | Day 1 | First Dose, Randomization, Vital Signs, Adverse Events, ConMeds, MIDAS, HIT-6, mTOC-4, MFIQ |
 | **V3** | Week 2 | Day 14 | +/- 2 days | Dose, Vital Signs, Adverse Events, ConMeds, MIDAS, HIT-6, mTOC-4, MFIQ |
 | **V4** | Week 4 | Day 28 | +/- 2 days | Dose, Vital Signs, Adverse Events, ConMeds, MIDAS, HIT-6, mTOC-4, MFIQ |
 | **V5** | Week 6 | Day 42 | +/- 2 days | Dose, Vital Signs, Adverse Events, ConMeds, MIDAS, HIT-6, mTOC-4, MFIQ |
