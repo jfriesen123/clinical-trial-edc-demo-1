@@ -1,0 +1,48 @@
+VISID,Visit_Name,Visit_Num,Target_Study_Day,Window_Lower_Day,Window_Upper_Day,FORMID,Form_Name,Requirement_Type
+V1_SCRN,Screening,1,-14,-28,-1,DM,Demographics,Required
+V1_SCRN,Screening,1,-14,-28,-1,VS,Vital Signs,Requrired
+
+V2_BASE_RAN,Baseline/Randomization,2,1,1,1,VS,Vital Signs,Required
+V2_BASE_RAN,Baseline/Randomization,2,1,1,1,AE,Adverse Events,CONTINUOUS
+V2_BASE_RAN,Baseline/Randomization,2,1,1,1,CM,Concomitant Medications,CONTINUOUS
+V2_BASE_RAN,Baseline/Randomization,2,1,1,1,QS,Questionnaires,REQUIRED
+
+V3_WK2,WEEK2,3,14,12,16,VS,Vital Signs,Required
+V3_WK2,WEEK2,3,14,12,16,AE,Adverse Events,CONTINUOUS
+V3_WK2,WEEK2,3,14,12,16,CM,Concomitant Medications,CONTINUOUS
+V3_WK2,WEEK2,3,14,12,16,QS,Questionnaires,REQUIRED
+
+V4_WK4,WEEK4,4,28,26,30,VS,Vital Signs,Required
+V4_WK4,WEEK4,4,28,26,30,AE,Adverse Events,CONTINUOUS
+V4_WK4,WEEK4,4,28,26,30,CM,Concomitant Medications,CONTINUOUS
+V4_WK4,WEEK4,4,28,26,30,QS,Questionnaires,REQUIRED
+
+V5_WK6,WEEK6,5,42,40,44,VS,Vital Signs,Required
+V5_WK6,WEEK6,5,42,40,44,AE,Adverse Events,CONTINUOUS
+V5_WK6,WEEK6,5,42,40,44,CM,Concomitant Medications,CONTINUOUS
+V5_WK6,WEEK6,5,42,40,44,QS,Questionnaires,REQUIRED
+
+V6_WK8,WEEK8,6,56,54,58,VS,Vital Signs,Required
+V6_WK8,WEEK8,6,56,54,58,AE,Adverse Events,CONTINUOUS
+V6_WK8,WEEK8,6,56,54,58,CM,Concomitant Medications,CONTINUOUS
+V6_WK8,WEEK8,6,56,54,58,QS,Questionnaires,REQUIRED
+
+V7_WK10,WEEK10,7,70,68,72,VS,Vital Signs,Required
+V7_WK10,WEEK10,7,70,68,72,AE,Adverse Events,CONTINUOUS
+V7_WK10,WEEK10,7,70,68,72,CM,Concomitant Medications,CONTINUOUS
+V7_WK10,WEEK10,7,70,68,72,QS,Questionnaires,REQUIRED
+
+V8_WK12_EOT,End of Treatment,8,84,82,86,VS,Vital Signs,Required
+V8_WK12_EOT,End of Treatment,8,84,82,86,AE,Adverse Events,CONTINUOUS
+V8_WK12_EOT,End of Treatment,8,84,82,86,CM,Concomitant Medications,CONTINUOUS
+V8_WK12_EOT,End of Treatment,8,84,82,86,QS,Questionnaires,REQUIRED
+
+V8_FU1,Follow-up1,9,140,126,154,VS,Vital Signs,Required
+V8_FU1,Follow-up1,9,140,126,154,AE,Adverse Events,CONTINUOUS
+V8_FU1,Follow-up1,9,140,126,154,CM,Concomitant Medications,CONTINUOUS
+V8_FU1,Follow-up1,9,140,126,154,QS,Questionnaires,REQUIRED
+
+V9_FU2,Follow-up2,10,196,182,210,VS,Vital Signs,Required
+V9_FU2,Follow-up2,10,196,182,210,AE,Adverse Events,CONTINUOUS
+V9_FU2,Follow-up2,10,196,182,210,CM,Concomitant Medications,CONTINUOUS
+V9_FU2,Follow-up2,10,196,182,210,QS,Questionnaires,REQUIRED
