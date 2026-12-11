@@ -9,7 +9,7 @@ CREATE TABLE subjects (
   )
   
 CREATE TABLE visits (
-  VISID            INT  PRIMARY KEY,
+  VISID            VARCHAR(20)  PRIMARY KEY,
   SUBJID           VARCHAR(20)  NOT NULL,
   VISPERF          CHAR(1)  NOT NULL CHECK (VISPERF IN ('Y', 'N')),
   VISSTDAT         DATE  NULL,
