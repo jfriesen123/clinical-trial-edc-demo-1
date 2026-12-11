@@ -25,8 +25,8 @@
 | **V6** | Week 8 | Day 56 | +/- 2 days | Dose, Vital Signs, Adverse Events, ConMeds, MIDAS, HIT-6, mTOC-4, MFIQ |
 | **V7** | Week 10 | Day 70 | +/- 2 days | Dose, Vital Signs, Adverse Events, ConMeds, MIDAS, HIT-6, mTOC-4, MFIQ |
 | **V8** | Week 12 / End of Treatment | Day 84 | +/- 2 days | Last Dose, Vital Signs, Adverse Events, ConMeds, MIDAS, HIT-6, mTOC-4, MFIQ |
-| **FU1** | Week 20 | Day 140 | +/- 2 days | Vital Signs, Adverse Events, ConMeds,  MIDAS, HIT-6, mTOC-4, MFIQ |
-| **FU2** | Week 28 | Day 196 | +/- 2 days | Vital Signs, Adverse Events, ConMeds, MIDAS, HIT-6, mTOC-4, MFIQ |
+| **FU1** | Follow-up 1, Week 20 | Day 140 | +/- 2 days | Vital Signs, Adverse Events, ConMeds,  MIDAS, HIT-6, mTOC-4, MFIQ |
+| **FU2** | Follow-up 2, Week 28 | Day 196 | +/- 2 days | Vital Signs, Adverse Events, ConMeds, MIDAS, HIT-6, mTOC-4, MFIQ |
 
 ###### MIDAS = Migraine Disability Test, HIT-6 = Headache Impact Test, mTOC-4 = Migraine Treatment Optimization Questionnaire, MFIQ = Migraine Functional Impact Questionnaire 
 # Scope of Simulated eCRFs
