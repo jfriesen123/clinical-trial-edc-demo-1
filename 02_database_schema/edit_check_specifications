@@ -1,0 +1,9 @@
+check_iD,domain,severity,target_table,logic_summary,query_text
+EC_AE_001,AE,Cross-Form Hard Stop,adverse_events / subjects,"AESTDAT < subjects.RDICDAT", "AE start date is before date informed consent was acquired. Please verify."
+EC_AE_002,AE,Hard Stop,adverse_events,"AEENDAT < AESTDAT","AE start date must be before AE end date. Please verify."
+EC_AE_003,AE,Warning,adverse_events,"AEONG = 'N' AND AEENDAT IS NULL", "Please enter an end date if AE is ongoing."
+EC_AE_004,AE,Cross-Form Warning,subjects / adverse_events,"subjects.AEOCCUR ='Y' AND adverse_events.AEID IS NULL", "AE occured answered yes, but there is no AE lists. Please verify."
+EC_VS_001,VS,Query,vital_signs,"SYSBP < 60 OR SYSBP > 250","Systolic blood pressure is out of range, please verify."
+EC_VS_002,VS,Query,vital_signs,"DIABP < 30 OR SYSBP > 150","Diastolic blood pressure is out of range, please verify."
+EC_VS_003,VS,Query,vital_signs,"PULSE < 30 OR SYSBP > 220","Pulse is out of range, please verify."
+EC_DM_001,DM,Hard Stop,demographics,"BRTYY IS NULL","Please enter the birth year."
