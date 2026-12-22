@@ -18,7 +18,7 @@ CM,Concomitant Medications,2,CMINDC,CM Indication,Text,200,N,Free text or AE Lin
 CM,Concomitant Medications,3,CMSTDAT,Medication Start Date,Date,YYYY-MM-DD,Y,Valid Date (Partial allowed),None,CM.CMSTDTC
 CM,Concomitant Medications,4,CMONGO,Ongoing at End of Study?,Codelist,1,Y,Y=Yes | N=No,If Y disable CMENDAT,CM.CMENRF
 CM,Concomitant Medications,5,CMENDAT, Concomitant Meds End Date,Date,YYYY-MM-DD,Conditional,Valid Date (Partial allowed),Enable if CMONGO = N,CM.CMENDAT
-QS_MIDAS,Migraine Disability Test,1,QSPERM, Was the MIDAS Questionnaire Completed?,Codelist,1,Y=Yes | N=NO,QS.QSSTAT
-QS_HIT6,Headache Impact Test,2,QSPERM,Was the HIT-6 Questionnaire Completed?,Codelist,1,Y=Yes | N=NO,QS.QSSTAT
-QS_mTOC,Migraine Treatment Optimization Questionnaire,3,QSPERM,Was the mTOC-4 Questionnaire Completed?,Codelist,1,Y=Yes | N=NO,QS.QSSTAT
-QS_MFIQ,Migraine Functional Impact Questionnaire,4,QSPERM,Was the MFIQ Questionnaire Completed?,Codelist,1,Y=Yes | N=NO,QS.QSSTAT
+QS_MIDAS,Migraine Disability Test,1,QSPERM,Was the MIDAS Questionnaire Completed?,Codelist,1,Y,Y=Yes | N=NO,None,QS.QSSTAT
+QS_HIT6,Headache Impact Test,2,QSPERM,Was the HIT-6 Questionnaire Completed?,Codelist,1,Y,Y=Yes | N=NO,None,QS.QSSTAT
+QS_mTOC,Migraine Treatment Optimization Questionnaire,3,QSPERM,Was the mTOC-4 Questionnaire Completed?,Codelist,1,Y,Y=Yes | N=NO,None,QS.QSSTAT
+QS_MFIQ,Migraine Functional Impact Questionnaire,4,QSPERM,Was the MFIQ Questionnaire Completed?,Codelist,1,Y,Y=Yes | N=NO,None,QS.QSSTAT
