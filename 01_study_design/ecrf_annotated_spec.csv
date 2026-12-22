@@ -7,13 +7,12 @@ VS,Vital Signs,2,VSDAT, Vital Signs Date,Date,(YYYY-MM-DD),Conditional,Valid Stu
 VS,Vital Signs,3,SYSBP,Systolic Blood Pressure (mmHg),Int,3,Conditional,60-250,Enable if VSPERF = Y,VS.VSORRES (VSTESTCD=SYSBP)
 VS,Vital Signs,4,DIABP, Diastolic Blood Pressure (mmHg),Int,3,Conditional,30-150,Enable if VSPERF = Y,VS.VSORRES (VSTESTCD=DIABP)
 VS,Vital Signs,5,PULSE,Pules Rate (beats/min),Int,3,Conditional,30-220,Enable if VSPERF = Y,VS.VSORRES (VSTESTCD=PULSE)
-AE,Adverse Events,1,AEOCCUR,Adverse Event Occurance,Codelist,1,Y,Y=Yes | N=No,If Y trigger/unlock AE Log form; if N disable AE log
-AE,Adverse Events,2,AETERM,Reported Term for the Adverse Event,Char,200,Conditional,Free text (MedDRA coded downstream),Enable if AEOCCUR = Y, AE.AETERM
-AE,Adverse Events,3,AESTDAT,Adverse Event Start Date,Date,YYYY-MM-DD,Conditional,>= RFICDAT,Enable if AEOCCUR = Y,AE.AESTDTC
-AE,Adverse Events,4,AEONGO,Ongoing Adverse Event,Codelist,1,Conditional,Y=Yes | N=No,Enable if AEOCCUR = Y | if Y disable AEENDAT,AE.AEENRF
-AE,Adverse Events,4,AEENDAT,Adverse Event End Date,Date,YYYY-MM-DD,Conditional,>= AESTDAT,Enable if AEOCCUR = Y | Enable if AEONGO = N,AE.AEENDTC
-AE,Adverse Events,5,AESEV,Severity / Intensity,Codelist,10,Conditional,MILD | MODERATE | SEVERE,Enable if AEOCCUR = Y,AE.AESEV
-AE,Adverse Events,6,AESER,AE Serious Event,Codelist,1,Conditional,Y=Yes | N=No,Enable if AEOCCUR = Y | If Y trigger SAE Alert,AE.AESER
+AE,Adverse Events,2,AETERM,Reported Term for the Adverse Event,Char,200,N,Free text (MedDRA coded downstream),None, AE.AETERM
+AE,Adverse Events,3,AESTDAT,Adverse Event Start Date,Date,YYYY-MM-DD,Conditional,>= RFICDAT,Enable if AETERM NOT NULL,AE.AESTDTC
+AE,Adverse Events,4,AEONGO,Ongoing Adverse Event,Codelist,1,Conditional,Y=Yes | N=No,Enable if AESTDAT NOT NULL,AE.AEENRF
+AE,Adverse Events,4,AEENDAT,Adverse Event End Date,Date,YYYY-MM-DD,Conditional,>= AESTDAT,Enable if AEONGO = N,AE.AEENDTC
+AE,Adverse Events,5,AESEV,Severity / Intensity,Codelist,10,Conditional,MILD | MODERATE | SEVERE,None,AE.AESEV
+AE,Adverse Events,6,AESER,AE Serious Event,Codelist,1,Conditional,Y=Yes | N=No,If Y trigger SAE Alert,AE.AESER
 CM,Concomitant Medications,1,CMTRT,Reported Name of Drug Med or Therapy,Text,200,N,Free text (WHODrug coded downstream),None,CM.CMTRT
 CM,Concomitant Medications,2,CMINDC,CM Indication,Text,200,N,Free text or AE Link,None,CM.CMINDC
 CM,Concomitant Medications,3,CMSTDAT,Medication Start Date,Date,YYYY-MM-DD,Y,Valid Date (Partial allowed),None,CM.CMSTDTC
