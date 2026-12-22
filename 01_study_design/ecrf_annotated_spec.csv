@@ -5,7 +5,7 @@ DM,Demographics,3,RFICDAT, Infromed Consent Date,Date,YYYY-MM-DD,Y,<=Baseline Vi
 VS,Vital Signs,1,VSPERF, Vital Signs Performed,Codelist,1,Y,Y=Yes | N=No,If N disable fields 2-5,VS.VSSTAT
 VS,Vital Signs,2,VSDAT, Vital Signs Date,Date,(YYYY-MM-DD),Conditional,Valid Study Date,Enable if VSPERF = Y,VS.VSDTC
 VS,Vital Signs,3,SYSBP,Systolic Blood Pressure (mmHg),Int,3,Conditional,60-250,Enable if VSPERF = Y,VS.VSORRES (VSTESTCD=SYSBP)
-VS,Vital Signs,4.DIABP, Diastolic Blood Pressure (mmHg),Int,3,Conditional,30-150,Enable if VSPERF = Y,VS.VSORRES (VSTESTCD=DIABP)
+VS,Vital Signs,4,DIABP, Diastolic Blood Pressure (mmHg),Int,3,Conditional,30-150,Enable if VSPERF = Y,VS.VSORRES (VSTESTCD=DIABP)
 VS,Vital Signs,5,PULSE,Pules Rate (beats/min),Int,3,Conditional,30-220,Enable if VSPERF = Y,VS.VSORRES (VSTESTCD=PULSE)
 AE,Adverse Events,1,AEOCCUR,Adverse Event Occurance,Codelist,1,Y,Y=Yes | N=No,If Y trigger/unlock AE Log form; if N disable AE log
 AE,Adverse Events,2,AETERM,Reported Term for the Adverse Event,Char,200,Conditional,Free text (MedDRA coded downstream),Enable if AEOCCUR = Y, AE.AETERM
